@@ -430,6 +430,222 @@ window.LAB = {
   /* ---------------- 新闻动态 ---------------- */
   news: [
     {
+      "date": "2025-04-21",
+      "type": "media",
+      "pl": "web",
+      "src": {
+        "zh": "科技日报 · 数字报 2 版",
+        "en": "Science and Technology Daily, p.2"
+      },
+      "t": {
+        "zh": "科技日报 2 版：安全高效的液态储氢新方案提出",
+        "en": "ST Daily print edition: a safe and efficient liquid hydrogen storage scheme"
+      },
+      "d": {
+        "zh": "《科技日报》2025 年 4 月 21 日 2 版纸媒原文，记者张晔、通讯员王一凡与华如楠。报道原子团簇促进甲酸液态储氢方案，以及田佳琪、宋颖等 8 名本科生团队研制的设备（稳定性提高 50%、产氢量提升 56%）。",
+        "en": "The print report of 21 April 2025 by Zhang Ye, Wang Yifan and Hua Runan on atomic-cluster-promoted formic-acid hydrogen storage and the undergraduate team's prototype with 50% higher stability and 56% higher hydrogen output."
+      },
+      "u": "https://app.kjrb.com.cn/app/template/displayTemplate/news/newsDetail/149242.html?isDigital=true&isShare=true"
+    },
+    {
+      "date": "2025-04-21",
+      "type": "media",
+      "pl": "web",
+      "src": {
+        "zh": "扬州大学官网 · 转载科技日报",
+        "en": "Yangzhou University (ST Daily reprint)"
+      },
+      "t": {
+        "zh": "学校官网转载：【科技日报】安全高效的液态储氢新方案提出",
+        "en": "University news reprints the ST Daily liquid hydrogen storage report"
+      },
+      "d": {
+        "zh": "学校官网全文转载《科技日报》报道，并附数字报原文链接。文中说明甲酸含氢量 4.4 wt%、释氢温和可逆，以及全球每年因储氢泄漏造成超 20 亿美元损失的背景。",
+        "en": "The university news portal reprints the full ST Daily story with a link to the digital edition, noting formic acid's 4.4 wt% hydrogen content and the USD 2 billion annual loss from storage leakage."
+      },
+      "u": "https://www.yzu.edu.cn/info/1124/122376.htm"
+    },
+    {
+      "date": "2025-04-21",
+      "type": "media",
+      "pl": "web",
+      "src": {
+        "zh": "人民网 · 财经频道",
+        "en": "People's Daily Online"
+      },
+      "t": {
+        "zh": "人民网转载：安全高效的液态储氢新方案提出",
+        "en": "People's Daily Online: a safe and efficient liquid hydrogen storage scheme"
+      },
+      "d": {
+        "zh": "人民网财经频道转载《科技日报》扬州 4 月 20 日电，详述高压气态储氢的泄漏爆炸风险、固态储氢的动力学瓶颈，以及「激光脉冲诱导原子团簇动态催化」策略。",
+        "en": "People's Daily Online reprints the ST Daily dispatch, covering the explosion risk of compressed hydrogen, the kinetic limits of solid hydrides, and the laser-pulse-induced cluster dynamic catalysis strategy."
+      },
+      "u": "https://finance.people.com.cn/BIG5/n1/2025/0421/c1004-40464531.html"
+    },
+    {
+      "date": "2025-04-21",
+      "type": "media",
+      "pl": "web",
+      "src": {
+        "zh": "环球网 · 转载科技日报",
+        "en": "Huanqiu / Global Times (ST Daily reprint)"
+      },
+      "t": {
+        "zh": "环球网转载：原子团簇促进甲酸液态储氢新思路",
+        "en": "Huanqiu: atomic clusters open a route to formic-acid hydrogen storage"
+      },
+      "d": {
+        "zh": "环球网 4 月 21 日 08:57 转载，来源标注科技日报，完整保留记者署名与成果数据（2 项发明专利受理、1 项软著、4 篇论文、产学研合作）。",
+        "en": "Posted 08:57 on 21 April with full ST Daily attribution, retaining the details of two patent applications, one software copyright, four papers and industry collaboration."
+      },
+      "u": "https://www.huanqiu.com/article/4MMZwnxngaK"
+    },
+    {
+      "date": "2025-04-21",
+      "type": "media",
+      "pl": "web",
+      "src": {
+        "zh": "北极星氢能网",
+        "en": "Polaris Hydrogen Energy Network"
+      },
+      "t": {
+        "zh": "北极星氢能网：扬州大学科研团队提出液态储氢新方案",
+        "en": "Polaris Hydrogen: YZU team proposes a liquid hydrogen storage scheme"
+      },
+      "d": {
+        "zh": "行业媒体从氢能产业角度转载，补充学院学科与科研平台介绍（物理学国家级一流本科专业建设点、江苏省重点学科等）。",
+        "en": "Trade-media coverage framed for the hydrogen industry, adding context on the school's disciplines and research platforms."
+      },
+      "u": "https://news.bjx.com.cn/html/20250421/1437883.shtml"
+    },
+    {
+      "date": "2025-04-30",
+      "type": "media",
+      "pl": "web",
+      "src": {
+        "zh": "北极星电力新闻网",
+        "en": "Polaris Electric Power News"
+      },
+      "t": {
+        "zh": "北极星电力网：扬州大学提出安全高效的液态储氢新方案",
+        "en": "Polaris Electric Power: YZU proposes safe liquid hydrogen storage"
+      },
+      "d": {
+        "zh": "4 月 30 日行业媒体二次报道，重点介绍设备稳定性提高 50%、产氢量提升 56% 及与扬州氢蓝科技等企业的产学研合作。",
+        "en": "A later trade-media follow-up highlighting the 50% stability gain, 56% hydrogen-output increase and industry partnerships."
+      },
+      "u": "https://news.bjx.com.cn/html/20250430/1439629.shtml"
+    },
+    {
+      "date": "2025-04-22",
+      "type": "media",
+      "pl": "web",
+      "src": {
+        "zh": "搜狐网 · 科技频道",
+        "en": "Sohu Science & Technology"
+      },
+      "t": {
+        "zh": "搜狐：液态储氢新突破，扬州大学提出安全高效方案",
+        "en": "Sohu: a breakthrough in safe liquid hydrogen storage at YZU"
+      },
+      "d": {
+        "zh": "门户平台以科普笔法改写报道，补充氢能产业背景与储氢技术「卡脖子」难题的说明，面向大众读者解读原子团簇动态催化策略。",
+        "en": "A popular-science rewrite for general readers, adding industry background and explaining the cluster dynamic catalysis strategy in accessible terms."
+      },
+      "u": "https://www.sohu.com/a/887292555_121956424"
+    },
+    {
+      "date": "2025-04-21",
+      "type": "media",
+      "pl": "wechat",
+      "src": {
+        "zh": "微信公众号 · 科技日报转载",
+        "en": "WeChat account (ST Daily reprint)"
+      },
+      "t": {
+        "zh": "微信公众号转载：扬州大学团队提出安全高效液态储氢新方案",
+        "en": "WeChat reprint: YZU team's liquid hydrogen storage scheme"
+      },
+      "d": {
+        "zh": "微信公众号平台同步转载《科技日报》通稿，标注来源科技日报扬州 4 月 20 日电及记者张晔、通讯员王一凡与华如楠。",
+        "en": "A WeChat reprint of the ST Daily dispatch with full source and reporter attribution."
+      },
+      "u": "http://mp.weixin.qq.com/s?__biz=MzkyNDc0NTc2OA==&mid=2247486299&idx=1&sn=04a30d6781e65f631fd69f735eadd875"
+    },
+    {
+      "date": "2026-09-05",
+      "type": "media",
+      "pl": "web",
+      "src": {
+        "zh": "X-MOL 学术平台",
+        "en": "X-MOL"
+      },
+      "t": {
+        "zh": "X-MOL：大湾区大学 / 中山大学 LPR 首次揭示自陷激子",
+        "en": "X-MOL: LPR reveals self-trapped excitons in BPQDs"
+      },
+      "d": {
+        "zh": "X-MOL 资讯栏目转载论文解读，列出尺寸、溶剂、掺杂三个调控变量，附完整论文信息与基金支持（含江苏省自然科学基金 BK20230555）。",
+        "en": "X-MOL's research-news column reprints the paper walkthrough with full bibliographic details and funding information, including NSFC and Jiangsu grants."
+      },
+      "u": "https://m.x-mol.com/news/958611"
+    },
+    {
+      "date": "2026-09-04",
+      "type": "media",
+      "pl": "wechat",
+      "src": {
+        "zh": "材料科学与工程（微信公众号）",
+        "en": "Materials Science and Engineering (WeChat)"
+      },
+      "t": {
+        "zh": "材料科学与工程公众号：LPR 自陷激子工作全文解读",
+        "en": "MSE WeChat: full walkthrough of the LPR STE study"
+      },
+      "d": {
+        "zh": "公众号首发长文，以八个分节系统解读 ωB97X-D* 泛函三重验证、尺寸主开关、溶剂介电屏蔽、边缘掺杂浓度双重性、深 STE 鲁棒性及 As/Sb/Bi 普适性，并附完整论文信息表。",
+        "en": "The original long-form WeChat article: eight sections covering functional validation, size as master switch, solvent screening, concentration-dependent doping, robustness of deep STEs and extension to As/Sb/Bi."
+      },
+      "u": "http://mp.weixin.qq.com/s?__biz=MzA4NDk3ODEwNQ==&mid=2698912295&idx=2&sn=33085f5dc9ae1e9a3390c03b3cf74dc3"
+    },
+    {
+      "date": "2026-09-05",
+      "type": "media",
+      "pl": "wechat",
+      "src": {
+        "zh": "翼享学术（微信公众号）",
+        "en": "Yi Xiang Academic (WeChat)"
+      },
+      "t": {
+        "zh": "翼享学术：黑磷量子点自陷激子的四个关键问题",
+        "en": "Yi Xiang Academic: four key questions on STEs in BPQDs"
+      },
+      "d": {
+        "zh": "以「四个科学问题」为线索重述 LPR 工作，逐图说明量子限域、溶剂介电环境、掺杂浓度双向调控与 VA 族普适性，并整理结论与展望。",
+        "en": "A question-driven retelling of the LPR paper with figure-by-figure notes on quantum confinement, solvent effects, dual-role doping and transferability across group-VA puckered quantum dots."
+      },
+      "u": "http://mp.weixin.qq.com/s?__biz=MzI4NDkwMjEwNA==&mid=2247568253&idx=1&sn=03f9004871e15a73d55e267a4d01f528"
+    },
+    {
+      "date": "2026-08-10",
+      "type": "talk",
+      "pl": "web",
+      "src": {
+        "zh": "兰州理工大学理学院",
+        "en": "School of Science, Lanzhou Univ. of Technology"
+      },
+      "t": {
+        "zh": "兰州理工大学理学院：扬州大学裴玮副教授来校进行学术交流",
+        "en": "LUT School of Science: Wei Pei visits for academic exchange"
+      },
+      "d": {
+        "zh": "理学院官网另行发布的交流通稿，附裴玮学术简介：以第一/通讯作者发表纯理论工作 40 余篇，累计他引超 3100 次、h 因子 25，3 篇 ESI 高被引、1 篇热点论文。",
+        "en": "A separate official notice with an academic profile: over 40 first/corresponding-author theory papers, 3,100+ citations, h-index 25, three ESI highly cited papers and one hot paper."
+      },
+      "u": "https://lixue.lut.edu.cn/info/1212/8071.htm"
+    },
+    {
       "date": "2026-08-27",
       "type": "group",
       "pl": "wechat",
