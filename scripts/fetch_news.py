@@ -49,12 +49,25 @@ WEB_QUERIES = [
     "裴玮 超原子 团簇",
     "扬州大学 裴玮 JACS",
     '"Wei Pei" Yangzhou University cluster',
+    # 已核实成果的媒体转载常在标题里不出现姓名，按论文主题补检索
+    "裴玮 扬州大学 黑磷量子点 自陷激子",
+    "裴玮 扬州大学 Mn@Sn12 自旋",
+    "裴玮 扬州大学 CrI3 In2Se3 铁电",
+    "扬州大学 裴玮 J. Phys. Chem. Lett. 2026",
 ]
 
 WECHAT_QUERIES = [
     "裴玮 扬州大学",
     "裴玮 团簇",
     "裴玮 JACS",
+    "黑磷量子点 自陷激子 裴玮",
+    "Mn@Sn12 自旋 裴玮",
+]
+
+# 已核实属于本课题组的成果关键词：媒体转载标题不含姓名时用作兜底判定
+TOPIC_TERMS = [
+    "黑磷量子点", "自陷激子", "Mn@Sn12", "CrI3", "In2Se3",
+    "三层金属", "单团簇器件", "6c02587", "lpor.71759", "185428",
 ]
 
 # 学院/学校公众号名称中出现这些字样时，归类为「课题组」动态
@@ -231,14 +244,16 @@ def search_wechat(query, limit=12):
 
 # ---------------------------------------------------------------- 归类与清洗
 def relevant(item):
-    """同名作者较多：必须同时命中姓名与机构词，并排除已知噪声来源。"""
+    """同名作者较多：姓名+机构为准；已核实成果的主题词可作兜底，并排除已知噪声。"""
     blob = (item.get("title", "") + " " + item.get("desc", "") + " " + item.get("account", "")).replace(" ", "")
     if any(k in blob for k in EXCLUDE_TERMS):
         return False
     has_name = (SUBJECT_CN in blob) or ("WeiPei" in blob) or ("PeiWei" in blob)
-    if not has_name:
-        return False
-    return any(k in blob for k in REQUIRED_CONTEXT)
+    has_context = any(k in blob for k in REQUIRED_CONTEXT)
+    if has_name and has_context:
+        return True
+    # 转载稿常把姓名放在正文而非标题/摘要；主题词命中且带姓名或机构才放行
+    return any(t in blob for t in TOPIC_TERMS) and (has_name or has_context)
 
 
 def classify(title, desc, account=""):

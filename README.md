@@ -92,6 +92,10 @@ python scripts/fetch_news.py --limit 40      # 最多保留 40 条
 
 **新闻置顶**：在新闻条目（`data/news.json` 的 `items`，或 `assets/js/data.js` 的 `news` 数组）里加 `"pin": 1`——`1` 为最高优先级，也可用 `2`、`3` 参与置顶之间排序（数字越小越靠前）。页面会把置顶条目排到最前并显示「置顶」徽章；聚合脚本合并旧数据时会保留条目的 `pin`。
 
+**人工补录**：搜狗微信接口常被限流（返回 0 条），且部分学术公众号转载标题里不出现负责人姓名，自动脚本无法覆盖。重大成果的公众号报道需人工全网检索核实后，同时写入 `data/news.json` 与 `assets/js/data.js` 的 `news` 数组（前端按标题去重，重复写入不会显示两遍）。`relevant()` 里的 `TOPIC_TERMS` 用于放行为已核实成果的主题词。
+
+**缓存版本戳**：`index.html` 引用的 `site.css` / `data.js` / `app.js` 带 `?v=YYYYMMDD`。每次改动这三个文件后请同步更新戳，否则浏览器与 GitHub Pages CDN 可能继续用旧副本。`build_standalone.py` 用正则匹配，容忍带版本戳的写法。
+
 **检索配置**（脚本顶部，按需修改）：
 
 - `WEB_QUERIES` / `WECHAT_QUERIES`：检索词

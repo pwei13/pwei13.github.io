@@ -44,21 +44,21 @@ def main():
         news = None
         print("! 未找到 data/news.json，单文件版将只含内置报道", file=sys.stderr)
 
-    # 1) 样式内联
-    html = html.replace(
-        '<link rel="stylesheet" href="assets/css/site.css">',
-        "<style>\n" + css + "\n</style>", 1)
+    # 1) 样式内联（容忍 index.html 里带 ?v= 的缓存版本戳）
+    html = re.sub(
+        r'<link rel="stylesheet" href="assets/css/site\.css(?:\?[^"]*)?">',
+        lambda m: "<style>\n" + css + "\n</style>", html, count=1)
 
     # 2) 新闻聚合数据 + 内容数据 + 应用逻辑内联
     news_js = ""
     if news:
         news_js = "window.__NEWS_DATA__ = " + json.dumps(news, ensure_ascii=False) + ";\n"
-    html = html.replace(
-        '<script src="assets/js/data.js"></script>',
-        "<script>\n" + guard(news_js + data) + "\n</script>", 1)
-    html = html.replace(
-        '<script src="assets/js/app.js"></script>',
-        "<script>\n" + guard(app) + "\n</script>", 1)
+    html = re.sub(
+        r'<script src="assets/js/data\.js(?:\?[^"]*)?"></script>',
+        lambda m: "<script>\n" + guard(news_js + data) + "\n</script>", html, count=1)
+    html = re.sub(
+        r'<script src="assets/js/app\.js(?:\?[^"]*)?"></script>',
+        lambda m: "<script>\n" + guard(app) + "\n</script>", html, count=1)
 
     if "assets/css/site.css" in html or "assets/js/" in html:
         print("! 仍有外部资源引用未替换，请检查 index.html 的标签写法", file=sys.stderr)

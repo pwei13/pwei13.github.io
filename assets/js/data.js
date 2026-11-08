@@ -430,6 +430,96 @@ window.LAB = {
   /* ---------------- 新闻动态 ---------------- */
   news: [
     {
+      "date": "2026-10-22",
+      "type": "group",
+      "pl": "web",
+      "src": {
+        "zh": "J. Phys. Chem. Lett.",
+        "en": "J. Phys. Chem. Lett."
+      },
+      "t": {
+        "zh": "JPCL 发表：Mn@Sn₁₂ 内嵌笼团簇的超快核–壳自旋转移",
+        "en": "JPCL publishes ultrafast core–shell spin transfer in Mn@Sn₁₂"
+      },
+      "d": {
+        "zh": "于雪克、裴玮等以实时含时密度泛函理论揭示飞秒激光激发下 Mn 中心与 Sn₁₂ 笼之间的自旋极化电子重分布，并发现自旋守恒弛豫远快于自旋翻转。J. Phys. Chem. Lett. 2026, 17, 12118–12124，裴玮为通讯作者。",
+        "en": "Using real-time TDDFT, Xueke Yu, Wei Pei and co-workers resolve the femtosecond redistribution of spin-polarized electrons between the Mn centre and the Sn₁₂ cage, showing that spin-conserving relaxation far outpaces spin-flip relaxation. J. Phys. Chem. Lett. 2026, 17, 12118–12124; Wei Pei is the corresponding author."
+      },
+      "u": "https://doi.org/10.1021/acs.jpclett.6c02587"
+    },
+    {
+      "date": "2026-09-05",
+      "type": "media",
+      "pl": "web",
+      "src": {
+        "zh": "爱光学 · 光学期刊网（前沿进展）",
+        "en": "iOptics / Optics Journal (Frontiers)"
+      },
+      "t": {
+        "zh": "爱光学「前沿进展」：首次揭示黑磷量子点中的自陷激子",
+        "en": "iOptics Frontiers: self-trapped excitons in black phosphorus quantum dots"
+      },
+      "d": {
+        "zh": "中国激光杂志社「爱光学」以「前沿进展」栏目解读 LPR 工作，梳理尺寸、溶剂、掺杂三个调控变量，并介绍 ωB97X-D* 泛函的三重验证与 As、Sb、Bi 体系的普适性。",
+        "en": "The iOptics Frontiers column walks through the LPR study, covering the three control variables (size, solvent and doping), the three-way validation of the ωB97X-D* functional, and the extension to As, Sb and Bi puckered quantum dots."
+      },
+      "u": "https://49041402www.opticsjournal.net/J/NewOptics/News/PT260905000012PvSyV.html"
+    },
+    {
+      "date": "2026-09-05",
+      "type": "media",
+      "pl": "wechat",
+      "src": {
+        "zh": "科学材料站（微信公众号）",
+        "en": "SCI Materials Hub (WeChat)"
+      },
+      "t": {
+        "zh": "科学材料站深度解读：黑磷量子点自陷激子的尺寸、溶剂与掺杂调控",
+        "en": "SCI Materials Hub: how size, solvent and doping govern STEs in BPQDs"
+      },
+      "d": {
+        "zh": "逐图解读 LPR 论文核心图版，说明量子限域是 STE 的「主开关」、氧硫高浓度掺杂增强而氟始终抑制自陷，并指出深 STE 对环境扰动具有鲁棒性。",
+        "en": "A figure-by-figure reading of the LPR paper: quantum confinement as the master switch for STEs, concentration-dependent enhancement by O/S doping versus persistent suppression by F, and the robustness of deep STEs against environmental perturbations."
+      },
+      "u": "http://mp.weixin.qq.com/s?__biz=MzA5NjI0NTY4MA==&mid=2247611267&idx=8&sn=27606969ba0ef36c9d688f36948b1fe8"
+    },
+    {
+      "date": "2026-09-05",
+      "type": "media",
+      "pl": "wechat",
+      "src": {
+        "zh": "研之成理（微信公众号）",
+        "en": "Yan Zhi Cheng Li (WeChat)"
+      },
+      "t": {
+        "zh": "研之成理：LPR 纯计算工作解读黑磷量子点自陷激子",
+        "en": "Yan Zhi Cheng Li: a computational account of STEs in BPQDs"
+      },
+      "d": {
+        "zh": "以「一句话亮点」加分节图解的形式解读 LPR 论文，附研究方法、八个分节结论与完整论文信息，供读者快速把握纯计算工作的设计逻辑。",
+        "en": "A structured walkthrough of the LPR paper with highlighted takeaways, sectioned figures, methods and full bibliographic details for a quick grasp of the all-computational design logic."
+      },
+      "u": "http://mp.weixin.qq.com/s?__biz=MzUxMDMzODg2Ng==&mid=2247833427&idx=6&sn=feef49e4c5012d069c61495e8e547429"
+    },
+    {
+      "date": "2026-06-10",
+      "type": "group",
+      "pl": "wechat",
+      "src": {
+        "zh": "扬州大学物理科学与技术学院（微信公众号）",
+        "en": "School of Physical Science and Technology, YZU (WeChat)"
+      },
+      "t": {
+        "zh": "学院「挑战杯」经验分享会：裴玮受邀指导，宋颖分享备赛经验",
+        "en": "Challenge Cup workshop: Wei Pei advises, Ying Song shares competition experience"
+      },
+      "d": {
+        "zh": "分享会围绕选题、团队协作与答辩展开。裴玮提醒选题要「大视角、小切口」、避免纯理论抽象化；本科生宋颖作为获奖学生代表分享选题、材料申报、团队分工与专利申请经验。",
+        "en": "The workshop covered topic selection, teamwork and defence. Wei Pei advised choosing a broad perspective with a narrow entry point; undergraduate Ying Song shared hands-on experience in topic selection, application materials, team roles and patent strategy."
+      },
+      "u": "http://mp.weixin.qq.com/s?__biz=MzU0MzUwNTYxOA==&mid=2247687979&idx=1&sn=f06aa21503c07bb9db97f1b902f32bee"
+    },
+    {
       date: "2026-10-20", type: "award", pl: "", src: { zh: "课题组", en: "Group" },
       t: { zh: "周羽获 2026 年研究生国家奖学金，连续两年获此荣誉", en: "Yu Zhou receives the 2026 National Scholarship, his second consecutive award" },
       d: { zh: "硕士研究生周羽继 2025 年后再次获评研究生国家奖学金。其在学期间以第一作者在 JACS 发表三层金属–环–金属团簇自旋翻转工作。", en: "M.Sc. student Yu Zhou has been awarded the National Scholarship for Graduate Students for a second consecutive year, following his first-author JACS paper on spin switching in triple-decker clusters." }
