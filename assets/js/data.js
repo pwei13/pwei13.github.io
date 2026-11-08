@@ -430,6 +430,168 @@ window.LAB = {
   /* ---------------- 新闻动态 ---------------- */
   news: [
     {
+      "date": "2026-08-27",
+      "type": "group",
+      "pl": "wechat",
+      "src": {
+        "zh": "扬州大学物理科学与技术学院（微信公众号）",
+        "en": "School of Physics, YZU (WeChat)"
+      },
+      "t": {
+        "zh": "学院喜报：裴玮获批国家自然科学基金面上项目",
+        "en": "Wei Pei awarded an NSFC General Program grant"
+      },
+      "d": {
+        "zh": "2026 年度集中接收申请项目评审结果公布，学院共获批 8 项（面上 3 项、青年科学基金 C 类 5 项）。裴玮主持面上项目《光控「超原子」团簇的异构化动态机制及其超快单团簇器件构筑的理论研究》，经费 54 万元，执行期 2027.01–2030.12。",
+        "en": "The school secured eight NSFC grants for 2026, including three General Program projects. Wei Pei leads the project on light-controlled isomerisation dynamics of superatom clusters and ultrafast single-cluster devices (CNY 540,000; 2027.01–2030.12)."
+      },
+      "u": "http://mp.weixin.qq.com/s?__biz=MzU0MzUwNTYxOA==&mid=2247690308&idx=1&sn=5c204e815adc7e7152bdf2041f1280fa"
+    },
+    {
+      "date": "2026-08-21",
+      "type": "talk",
+      "pl": "web",
+      "src": {
+        "zh": "西北师范大学物理与电子工程学院",
+        "en": "College of Physics & Electronic Engineering, NWNU"
+      },
+      "t": {
+        "zh": "裴玮、于雪克应邀赴西北师范大学开展学术交流",
+        "en": "Wei Pei and Xueke Yu visit Northwest Normal University"
+      },
+      "d": {
+        "zh": "7 月 13 日受邀参加材料物理专业暑期小学期系列课程，分别作《单团簇器件的理论设计》与《界面工程调控二维范德华异质结超快自旋动力学》报告。裴玮以 M@Au₁₂ 核壳团簇与 Au₉ 高低自旋异构体为例介绍中心原子掺杂策略，并向母校学弟学妹分享求学经历。",
+        "en": "Invited lectures on 13 July within the summer-school series: theoretical design of single-cluster devices and interfacial engineering of ultrafast spin dynamics in 2D heterostructures. Wei Pei discussed central-atom doping in M@Au₁₂ and Au₉ clusters and shared his academic path with students at his alma mater."
+      },
+      "u": "https://wdxy.nwnu.edu.cn/2026/0821/c2487a282456/page.htm"
+    },
+    {
+      "date": "2026-08-10",
+      "type": "talk",
+      "pl": "web",
+      "src": {
+        "zh": "兰州理工大学理学院",
+        "en": "School of Science, Lanzhou Univ. of Technology"
+      },
+      "t": {
+        "zh": "裴玮应邀在兰州理工大学作「单团簇器件的理论设计」学术报告",
+        "en": "Invited talk at Lanzhou University of Technology on single-cluster devices"
+      },
+      "d": {
+        "zh": "8 月 4 日下午报告以双膦基配体保护的 M@Au₁₂ 纳米核壳团簇为模型，阐述中心原子替位掺杂对超原子轨道与激子特性的调控，揭示「原子构型—团簇激子特性—光电功能」关联，并介绍 Au₉ 团簇中金属内核点群对称性决定自旋态的发现。",
+        "en": "The 4 August lecture used diphosphine-protected M@Au₁₂ core–shell clusters to show how central-atom substitution tunes superatom orbitals and excitons, linking atomic configuration to photoelectronic function, and reported symmetry-determined spin states in Au₉ clusters."
+      },
+      "u": "https://www.lut.edu.cn/info/1063/127286.htm"
+    },
+    {
+      "date": "2026-07-15",
+      "type": "media",
+      "pl": "web",
+      "src": {
+        "zh": "中国科学报 · 科学网",
+        "en": "China Science Daily / ScienceNet"
+      },
+      "t": {
+        "zh": "科学网：破解功耗墙，新研究为超低功耗芯片打通关键堵点",
+        "en": "ScienceNet: a route around the power wall for ultra-low-power chips"
+      },
+      "d": {
+        "zh": "记者李晨报道，裴玮团队联合华南师范大学在《美国化学会志》发表理论成果：在完整保留器件结构的前提下，通过极微小机械形变精准调控分子自旋态完成信息读写，从底层物理原理上规避「通电必发热」，为超低功耗存储器提供新路径。对应论文 DOI 10.1021/jacs.6c07842（周羽第一作者，裴玮等共同通讯）。",
+        "en": "Reporter Li Chen covers the JACS theory work by Wei Pei's group with South China Normal University: minute mechanical deformation switches molecular spin states without altering the device framework, sidestepping Joule heating in conventional current-driven memory. DOI 10.1021/jacs.6c07842 (Yu Zhou first author; Wei Pei co-corresponding)."
+      },
+      "u": "https://news.sciencenet.cn/htmlnews/2026/7/568210.shtm"
+    },
+    {
+      "date": "2026-06-27",
+      "type": "group",
+      "pl": "web",
+      "src": {
+        "zh": "扬州大学 · 学校要闻",
+        "en": "Yangzhou University News"
+      },
+      "t": {
+        "zh": "学校要闻：裴玮在单团簇自旋电子学领域取得重要研究进展",
+        "en": "University news: progress in single-cluster spintronics"
+      },
+      "d": {
+        "zh": "报道 JACS《Structure-Induced Spin Switching in Triple-Decker Metal–Ring–Metal Nanoclusters》：三层夹心团簇中穿透五元环的金属—金属键形成天然磁学通道，微观机械调控可在不破坏分子骨架的前提下触发高低自旋可逆交叉，并呈现类「纳米马达」旋转异构化与优异磁各向异性势垒。硕士研究生周羽为第一作者。",
+        "en": "Coverage of the JACS paper on triple-decker metal–ring–metal nanoclusters: the metal–metal bond threading the central five-membered ring forms a magnetic channel, and mechanical control triggers reversible high-to-low spin crossover without breaking the framework. M.Sc. student Yu Zhou is the first author."
+      },
+      "u": "https://www.yzu.edu.cn/info/1120/126335.htm"
+    },
+    {
+      "date": "2025-12-17",
+      "type": "group",
+      "pl": "web",
+      "src": {
+        "zh": "扬州大学物理科学与技术学院",
+        "en": "School of Physics, YZU"
+      },
+      "t": {
+        "zh": "学院报道：JACS 发表全可逆单超原子结光电子开关",
+        "en": "School news: a fully reversible single-superatom photoelectronic switch in JACS"
+      },
+      "d": {
+        "zh": "报道 JACS《Fully Reversible Photoelectronic Switching Enabled by Delocalized Excitons in a Single Superatom Junction》：18 价电子超原子团簇的激子离域带来大偶极矩，经卤化物连接体与金电极共价键合后，0.50 V 低门压下开关比达 10⁴–10⁵。裴玮为第一作者，于雪克、周思为共同通讯作者。",
+        "en": "Coverage of the JACS paper: delocalised excitons in an 18-electron superatom produce a large dipole; with halide linkers to gold electrodes the junction switches fully reversibly at 0.50 V with an on/off ratio of 10⁴–10⁵. Wei Pei is the first author."
+      },
+      "u": "https://wlxy.yzu.edu.cn/info/1015/9153.htm"
+    },
+    {
+      "date": "2025-06-09",
+      "type": "award",
+      "pl": "web",
+      "src": {
+        "zh": "扬州大学 · 挑战杯江苏省赛",
+        "en": "Challenge Cup Jiangsu Provincial Contest"
+      },
+      "t": {
+        "zh": "「挑战杯」省赛二等奖：氢能高效液态存储的可控路径研究",
+        "en": "Second Prize, Challenge Cup Jiangsu: controllable liquid-phase hydrogen storage"
+      },
+      "d": {
+        "zh": "第十九届「挑战杯」江苏省选拔赛（6 月 7—9 日，南京信息工程大学）中，物理学院本科生团队田佳琪、宋颖、聂梦祥、胡文杰、胡宸瑜、侯惟晔、霍如斌、周晨依的项目获二等奖，指导教师裴玮、刘永风、周敏。项目提出甲酸动态可逆储氢与激光脉冲诱导团簇动态催化，实现数月尺度的安全储氢。",
+        "en": "At the 19th Challenge Cup Jiangsu provincial finals (7–9 June, NUIST), an eight-member undergraduate team from the School of Physics won second prize for dynamic reversible formic-acid hydrogen storage and laser-pulse-induced cluster catalysis. Advised by Wei Pei, Yongfeng Liu and Min Zhou."
+      },
+      "u": "https://xxgk.yzu.edu.cn/info/1009/23922.htm"
+    },
+    {
+      "date": "2025-04-20",
+      "type": "media",
+      "pl": "web",
+      "src": {
+        "zh": "科技日报（人民网、环球网等转载）",
+        "en": "Science and Technology Daily (syndicated)"
+      },
+      "t": {
+        "zh": "科技日报：原子团簇促进甲酸液态储氢，提出安全高效新方案",
+        "en": "Science and Technology Daily: atomic clusters enable safe formic-acid hydrogen storage"
+      },
+      "d": {
+        "zh": "记者张晔报道：高压气态储氢存在泄漏爆炸风险，固态储氢动力学受限，而甲酸含氢量 4.4 wt% 且释氢温和可逆。裴玮带领田佳琪、宋颖等 8 名本科生提出「激光脉冲诱导原子团簇动态催化」策略，用光场控制二氧化钛原子团簇表面 CO₂ 活化态以定向调控甲酸生成路径；已受理 2 项发明专利、获 1 项软著、发表论文 4 篇，研制的设备稳定性提高 50%、产氢量提升 56%，并与扬州氢蓝科技等开展产学研合作。网络版题为《将氢气「锁」在液体里，储氢技术有了新思路》，4 月 21 日 2 版题为《安全高效的液态储氢新方案提出》，人民网、环球网、北极星、搜狐、学校官网及多家公众号转载。",
+        "en": "Reporter Zhang Ye: with 4.4 wt% hydrogen and mild reversible release, formic acid avoids the explosion risk of compressed gas and the sluggish kinetics of solid hydrides. Wei Pei led eight undergraduates in a laser-pulse-induced cluster dynamic catalysis strategy that steers CO₂ hydrogenation on TiO₂ clusters toward formate. Two patents, one software copyright, four papers, and a prototype with 50% higher stability and 56% higher hydrogen output followed. Widely syndicated on 20–21 April 2025."
+      },
+      "u": "https://www.stdaily.com/web/gdxw/2025-04/20/content_328091.html"
+    },
+    {
+      "date": "2023-08-09",
+      "type": "talk",
+      "pl": "web",
+      "src": {
+        "zh": "河南师范大学物理学院",
+        "en": "School of Physics, Henan Normal University"
+      },
+      "t": {
+        "zh": "裴玮应邀在河南师范大学作「掺杂调控配体金团簇光响应性质」报告",
+        "en": "Invited talk at Henan Normal University on doping-tuned gold clusters"
+      },
+      "d": {
+        "zh": "8 月 9 日报告介绍配体保护纳米核壳团簇的类富勒烯超原子特性，及其电子结构、光捕获与激发态特性对内核金属种类和团簇尺寸的依赖；以双膦基配体保护的 M@Au₁₂ 为模型，用含时密度泛函理论系统探究团簇光响应全过程。",
+        "en": "The 9 August lecture introduced fullerene-like superatom behaviour in ligand-protected core–shell clusters and the dependence of optical absorption and excited states on the core metal and cluster size, using TDDFT on M@Au₁₂ as a model."
+      },
+      "u": "https://www.htu.edu.cn/jxky/list308.htm"
+    },
+    {
       "date": "2026-10-22",
       "type": "group",
       "pl": "web",
