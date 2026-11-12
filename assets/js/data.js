@@ -6,7 +6,7 @@
 
 window.LAB = {
   meta: {
-    updated: "2026-11-01",
+    updated: "2026-11-12",
     version: "1.0"
   },
 
@@ -55,7 +55,7 @@ window.LAB = {
 
   /* ---------------- 关键数据 ---------------- */
   stats: [
-    { n: "60", suffix: "+", zh: "SCI 论文", en: "SCI papers", note: { zh: "累计发表", en: "total" } },
+    { n: "70", suffix: "+", zh: "SCI 论文", en: "SCI papers", note: { zh: "累计发表", en: "total" } },
     { n: "30", suffix: "", zh: "第一 / 通讯作者", en: "first / corresponding", note: { zh: "独立成果", en: "as lead author" } },
     { n: "2700", suffix: "+", zh: "他引次数", en: "citations", note: { zh: "Web of Science", en: "Web of Science" } },
     { n: "23", suffix: "", zh: "h 因子", en: "h-index", note: { zh: "4 篇 ESI 高被引", en: "4 ESI highly cited" } }
@@ -152,6 +152,7 @@ window.LAB = {
     { y: 2026, a: "M. Liu, S. Mei, M. A. Khan, W. Pei, F. Lu, L. Min, M. Zhou", j: "Small", d: "e75711", u: "https://doi.org/10.1002/smll.75711" },
     { y: 2026, a: "T. Du, W. Pei*, P. Han, X. Yang, J. Zhao*, S. Zhou*", j: "Mater. Futures", d: "5, 045601", u: "http://iopscience.iop.org/article/10.1088/2752-5724/ae828c" },
     { y: 2026, a: "Y. Zhou, Y. Song, X. Yu*, S. Zhou*, W. Pei*, J. Zhao", j: "J. Am. Chem. Soc.", d: "148, 27688–27696", u: "https://doi.org/10.1021/jacs.6c07842", sel: true, t: "Structure-Induced Spin Switching in Triple-Decker Metal–Ring–Metal Nanoclusters" },
+    { y: 2026, a: "X. Yu, B. Li, Q. Gao, J. Sun*, X. Zhang*, W. Pei*, Y. Su, J. Zhao", j: "Phys. Rev. B", d: "114, 185428", u: "https://doi.org/10.1103/61jx-t2ky", sel: true, t: "Ferroelectric polarization switches ultrafast spin dynamics in CrI3/In2Se3 heterostructure" },
 
     /* 2025 */
     { y: 2025, a: "W. Pei*, P. Han, S. Zhou*, X. Yu*, J. Zhao", j: "J. Am. Chem. Soc.", d: "147, 45832–45839", u: "https://doi.org/10.1021/jacs.5c19434", sel: true, t: "Fully Reversible Photoelectronic Switching Enabled by Delocalized Excitons in a Single Superatom Junction" },
@@ -805,7 +806,7 @@ window.LAB = {
         "zh": "8 月 9 日报告介绍配体保护纳米核壳团簇的类富勒烯超原子特性，及其电子结构、光捕获与激发态特性对内核金属种类和团簇尺寸的依赖；以双膦基配体保护的 M@Au₁₂ 为模型，用含时密度泛函理论系统探究团簇光响应全过程。",
         "en": "The 9 August lecture introduced fullerene-like superatom behaviour in ligand-protected core–shell clusters and the dependence of optical absorption and excited states on the core metal and cluster size, using TDDFT on M@Au₁₂ as a model."
       },
-      "u": "https://www.htu.edu.cn/jxky/list308.htm"
+      "u": "https://www.htu.edu.cn/2023/0814/c8956a280132/page.htm"
     },
     {
       "date": "2026-10-22",
@@ -981,6 +982,258 @@ window.LAB = {
       date: "2024-06-20", type: "award", pl: "", src: { zh: "扬州大学", en: "Yangzhou University" },
       t: { zh: "入选扬州大学「青蓝工程」优秀青年骨干教师", en: "Selected for the \"Qinglan Project\" Outstanding Young Faculty program" },
       d: { zh: "2023 年入选扬州市「绿杨金凤」人才计划，2024 年入选校「青蓝工程」优秀青年骨干教师。", en: "Selected for the Lüyang Jinfeng Talent Program (Yangzhou, 2023) and the Qinglan Project (YZU, 2024)." }
+    },
+    {
+      "date": "2026-10-25",
+      "type": "media",
+      "pl": "wechat",
+      "src": {
+        "zh": "计算材料学（微信公众号）",
+        "en": "Computational Materials (WeChat)"
+      },
+      "t": {
+        "zh": "(纯计算) 扬州大学 /南京理工大学Phys. Rev. B: CrI3/α-In2Se3异质结中铁电极化切换的超快自旋动力学",
+        "en": "(Pure computation) YZU / NJUST Phys. Rev. B: ferroelectric switching of ultrafast spin dynamics in CrI3/α-In2Se3"
+      },
+      "d": {
+        "zh": "在线发表了 扬州大学 裴玮 副教授、张秀云教授和南京理工大学孙久雨副教授课题组的研究论文，题目为《Ferroelectric polarization switches ultrafast spin dynamics in CrI3/α−In2Se3 heterostructure》。原文来自「科研任我行」的「纯计算」专栏。",
+        "en": "A reprint of the Pure Computation column (originally from Keyan Ren Wo Xing) covering the Phys. Rev. B paper by Wei Pei, Xiuyun Zhang and Jiuyu Sun on ferroelectric control of ultrafast spin dynamics."
+      },
+      "u": "http://mp.weixin.qq.com/s?__biz=MzA3NDk5NDA5OA==&mid=2454876105&idx=5&sn=99b7eab2980affb27d3bcec3a080d563"
+    },
+    {
+      "date": "2026-09-28",
+      "type": "group",
+      "pl": "web",
+      "src": {
+        "zh": "Phys. Rev. B · APS",
+        "en": "Physical Review B · APS"
+      },
+      "t": {
+        "zh": "Phys. Rev. B 发表：铁电极化切换 CrI₃/α-In₂Se₃ 异质结的超快自旋动力学",
+        "en": "Phys. Rev. B: ferroelectric switching of ultrafast spin dynamics in CrI3/In2Se3"
+      },
+      "d": {
+        "zh": "论文 2026 年 9 月 28 日在线发表（114, 185428；DOI: 10.1103/61jx-t2ky）。于雪克为第一作者，张秀云、孙久雨、裴玮等合作；TDDFT 结合非绝热分子动力学表明，铁电极化方向决定光激发载流子走层间转移还是直接层内自旋翻转两条弛豫路径。2026-04-07 投稿，2026-09-14 接收。",
+        "en": "Published online 28 September 2026 as Phys. Rev. B 114, 185428 (DOI 10.1103/61jx-t2ky). Xueke Yu is first author, with Xiuyun Zhang, Jiuyu Sun and Wei Pei among the co-authors. TDDFT plus nonadiabatic molecular dynamics shows that the ferroelectric polarisation selects between interlayer charge transfer and direct intralayer spin flip."
+      },
+      "u": "https://doi.org/10.1103/61jx-t2ky"
+    },
+    {
+      "date": "2026-09-28",
+      "type": "media",
+      "pl": "wechat",
+      "src": {
+        "zh": "科研任我行（微信公众号）",
+        "en": "Keyan Ren Wo Xing (WeChat)"
+      },
+      "t": {
+        "zh": "「纯计算」逐图解读：CrI₃/α-In₂Se₃ 铁电极化控制的超快自旋动力学",
+        "en": "Pure Computation column: a figure-by-figure reading of ferroelectric spin control"
+      },
+      "d": {
+        "zh": "按六幅图版拆解 CrI₃/α-In₂Se₃ 的几何电子结构、含时磁矩、含时态密度与自旋电子弛豫，并列出投稿、接收与在线发表时间线。该文后被「计算材料学」转载。",
+        "en": "Walks through the six figures on geometry, time-dependent moments, time-dependent density of states and spin-carrier relaxation, with the full submission-to-publication timeline. Later reprinted by Computational Materials."
+      },
+      "u": "http://mp.weixin.qq.com/s?__biz=MzkxOTQxNDQyNw==&mid=2247546388&idx=3&sn=2f1457e99d28f2fe8831ea79867dfe5a"
+    },
+    {
+      "date": "2026-09-05",
+      "type": "media",
+      "pl": "wechat",
+      "src": {
+        "zh": "化学加（微信公众号）",
+        "en": "Huaxuejia (WeChat)"
+      },
+      "t": {
+        "zh": "化学加「计算」栏目：黑磷量子点自陷激子的尺寸、溶剂与掺杂调控",
+        "en": "Huaxuejia: size, solvent and dopant control of self-trapped excitons"
+      },
+      "d": {
+        "zh": "以要点形式梳理 LPR 纯计算工作：量子限域越强自陷越深（重组能 2.07 → 0.19 eV），溶剂介电屏蔽削弱自陷，边缘掺杂低浓度钝化、高浓度增强；裴玮、赵福利、刘天辉为通讯作者。",
+        "en": "A bullet-point summary of the LPR work: stronger confinement deepens the self-trapped exciton (reorganisation energy 2.07 to 0.19 eV), dielectric screening weakens it, and edge doping is concentration dependent. Wei Pei, Fuli Zhao and Tianhui Liu are corresponding authors."
+      },
+      "u": "http://mp.weixin.qq.com/s?__biz=MzAwOTExNzg4Nw==&mid=2657952677&idx=4&sn=26e3d76250a4d6f6ee467991b84786cf"
+    },
+    {
+      "date": "2026-09-05",
+      "type": "media",
+      "pl": "wechat",
+      "src": {
+        "zh": "爱光学 · 前沿进展（微信公众号）",
+        "en": "Aiguangxue · Frontiers (WeChat)"
+      },
+      "t": {
+        "zh": "爱光学公众号「前沿进展」：首次揭示黑磷量子点中的自陷激子",
+        "en": "Aiguangxue Wechat Frontiers: self-trapped excitons in black phosphorus quantum dots"
+      },
+      "d": {
+        "zh": "从软晶格中强激子–声子耦合切入，介绍大湾区大学理学院与中山大学团队如何用第一性原理计算确立尺寸、溶剂、掺杂三个调控变量，并验证 ωB97X-D* 泛函相对 CCSD 仅 0.01 eV 偏差。",
+        "en": "Starting from strong exciton–phonon coupling in soft lattices, it explains how the Great Bay University and Sun Yat-sen University teams established size, solvent and doping as the three control variables and validated the ωB97X-D* functional to within 0.01 eV of CCSD."
+      },
+      "u": "http://mp.weixin.qq.com/s?__biz=Mzg5NDY3NjU2Ng==&mid=2247573138&idx=2&sn=5a91c2e33f774777393525ad3a8c155d"
+    },
+    {
+      "date": "2026-09-05",
+      "type": "media",
+      "pl": "wechat",
+      "src": {
+        "zh": "邃瞳科学云（微信公众号）",
+        "en": "Suitong Science Cloud (WeChat)"
+      },
+      "t": {
+        "zh": "邃瞳科学云：LPR 纯计算一区顶刊解读黑磷量子点自陷激子",
+        "en": "Suitong Science Cloud: a detailed reading of the LPR self-trapped exciton paper"
+      },
+      "d": {
+        "zh": "分八节系统解读方法与结论，列出论文信息、作者与通讯单位（裴玮 / 扬州大学，赵福利 / 中山大学，刘天辉 / 大湾区大学）以及计算资源与基金支持。",
+        "en": "An eight-section walkthrough of methods and results, listing the paper details, authors, corresponding affiliations (Wei Pei / YZU, Fuli Zhao / SYSU, Tianhui Liu / GBAU), computing resources and funding."
+      },
+      "u": "http://mp.weixin.qq.com/s?__biz=MzU1MTgwNzIyNA==&mid=2247817956&idx=2&sn=9860d2cda6179ad6e77bb2d9fcc047ef"
+    },
+    {
+      "date": "2026-09-05",
+      "type": "media",
+      "pl": "wechat",
+      "src": {
+        "zh": "科研任我行（微信公众号）",
+        "en": "Keyan Ren Wo Xing (WeChat)"
+      },
+      "t": {
+        "zh": "「纯计算」专栏：大湾区大学 / 中山大学 LPR 自陷激子工作",
+        "en": "Pure Computation column: the GBAU / SYSU LPR self-trapped exciton work"
+      },
+      "d": {
+        "zh": "整理期刊、卷号与 DOI（Laser Photonics Rev. 2026, e71759；10.1002/lpor.71759），并逐图说明泛函验证、尺寸效应、溶剂屏蔽、掺杂双重性与 VA 族量子点普适性。",
+        "en": "Records the journal reference (Laser Photonics Rev. 2026, e71759; DOI 10.1002/lpor.71759) and covers functional benchmarking, size effects, solvent screening, the dual role of doping and the generality across pnictogen quantum dots."
+      },
+      "u": "http://mp.weixin.qq.com/s?__biz=MzkxOTQxNDQyNw==&mid=2247543949&idx=2&sn=ef59ca08f55b9fb81f1be5d719eeacd4"
+    },
+    {
+      "date": "2026-06-27",
+      "type": "media",
+      "pl": "web",
+      "src": {
+        "zh": "扬州大学新闻网 · 物理学院 · 网络思政中心",
+        "en": "YZU News, School of Physics & Online Ideological Education Centre"
+      },
+      "t": {
+        "zh": "校新闻网／学院／网络思政中心同步转载单团簇自旋电子学进展",
+        "en": "University news portal, school and campus centres relay the single-cluster spintronics result"
+      },
+      "d": {
+        "zh": "同一篇通稿由学校新闻网、物理科学与技术学院（集成电路学院）与网络思想政治工作中心同步发布，说明硕士研究生周羽为第一作者，裴玮、于雪克与周思为共同通讯作者，并获国家重点研发计划资助。",
+        "en": "The same release was carried by the university news portal, the School of Physical Science and Technology and the online ideological education centre, noting Yu Zhou as first author, Wei Pei, Xueke Yu and Si Zhou as co-corresponding authors, and national R&D programme support."
+      },
+      "u": "https://news.yzu.edu.cn/info/1002/12370.htm"
+    },
+    {
+      "date": "2026-06-25",
+      "type": "media",
+      "pl": "web",
+      "src": {
+        "zh": "X-MOL 资讯",
+        "en": "X-MOL News"
+      },
+      "t": {
+        "zh": "X-MOL 资讯：结构诱导的三层金属–环–金属纳米团簇自旋翻转",
+        "en": "X-MOL News: structure-induced spin switching in triple-decker nanoclusters"
+      },
+      "d": {
+        "zh": "逐图解读 JACS 工作：中央 E₅ 环垂直平移约 0.35 Å 或旋转约 58° 触发高低自旋交叉；单分子结高低自旋态零偏压电导分别为 25.4 μS 与 0.26 μS，开关比近两个数量级。",
+        "en": "A figure-by-figure account of the JACS paper: a 0.35 Å shift or 58° rotation of the central E5 ring drives spin crossover, and the junction conductance changes from 25.4 to 0.26 μS between spin states."
+      },
+      "u": "https://m.x-mol.com/news/955498"
+    },
+    {
+      "date": "2026-06-24",
+      "type": "media",
+      "pl": "wechat",
+      "src": {
+        "zh": "科研任我行（微信公众号）",
+        "en": "Keyan Ren Wo Xing (WeChat)"
+      },
+      "t": {
+        "zh": "「纯计算」JACS 解读：三层夹心团簇中结构诱导的自旋翻转",
+        "en": "Pure Computation column: structure-induced spin switching in triple-decker clusters"
+      },
+      "d": {
+        "zh": "给出投稿（2026-04-16）与接收（2026-06-16）时间线，并按五幅图版梳理几何结构、磁性质、温度依赖的中心环旋转与单分子结输运。",
+        "en": "Records the submission and acceptance timeline and walks through the five figures on geometry, magnetism, temperature-driven ring rotation and single-molecule junction transport."
+      },
+      "u": "http://mp.weixin.qq.com/s?__biz=MzkxOTQxNDQyNw==&mid=2247541480&idx=3&sn=27cd55647d174c4ad7cf4bf26e488365"
+    },
+    {
+      "date": "2025-12-04",
+      "type": "media",
+      "pl": "web",
+      "src": {
+        "zh": "扬州大学官网 · 学校要闻",
+        "en": "Yangzhou University News"
+      },
+      "t": {
+        "zh": "学校要闻：单超原子结中实现全可逆光电子开关",
+        "en": "University news: a fully reversible optoelectronic switch in a single superatom junction"
+      },
+      "d": {
+        "zh": "校方报道裴玮在单分子光电子学领域的进展：M@Au₁₂ 超原子团簇借助离域激子，在低栅压下实现全可逆光电导开关，为低功耗器件提供新路径。",
+        "en": "University coverage of the JACS work in which delocalised excitons in M@Au12 superatomic clusters enable fully reversible photoconductive switching at low gate bias."
+      },
+      "u": "https://www.yzu.edu.cn/info/1120/123832.htm"
+    },
+    {
+      "date": "2025-05-12",
+      "type": "group",
+      "pl": "web",
+      "src": {
+        "zh": "Adv. Funct. Mater. · Wiley",
+        "en": "Advanced Functional Materials · Wiley"
+      },
+      "t": {
+        "zh": "Adv. Funct. Mater. 发表：M@Au₈ 核壳团簇的高–低自旋异构体",
+        "en": "AFM: high-low spin isomers in M@Au8 core-shell clusters"
+      },
+      "d": {
+        "zh": "论文 2025 年 5 月 12 日在线发表（2507144；DOI: 10.1002/adfm.202507144）。硕士研究生杨晶为第一作者；中心替位掺杂 Fe/Cr/Mn 使高自旋态呈 C₂ 皇冠构型、低自旋态呈 D₂ 蝴蝶构型，自旋异构由 M@Au₈ 核的点群对称性主导。",
+        "en": "Published online 12 May 2025 (2507144; DOI 10.1002/adfm.202507144). M.Sc. student Jing Yang is first author; Fe/Cr/Mn substitution yields C2 crown high-spin and D2 butterfly low-spin isomers governed by the point-group symmetry of the M@Au8 core."
+      },
+      "u": "https://doi.org/10.1002/adfm.202507144"
+    },
+    {
+      "date": "2025-05-12",
+      "type": "media",
+      "pl": "wechat",
+      "src": {
+        "zh": "功能磁性材料（微信公众号）",
+        "en": "Functional Magnetic Materials (WeChat)"
+      },
+      "t": {
+        "zh": "功能磁性材料：杂原子掺杂诱导原子级精确金团簇高低自旋异构",
+        "en": "Functional Magnetic Materials: doping-induced spin isomers in atomically precise Au clusters"
+      },
+      "d": {
+        "zh": "从单原子磁体需超低温与超高真空的限制切入，逐图解读 M@Au₈ 异构体的电子结构、磁化率、EPR、光吸收与单团簇结输运。",
+        "en": "Frames the work against the cryogenic and ultra-high-vacuum limits of single-atom magnets and walks through electronic structure, susceptibility, EPR, optical absorption and single-cluster junction transport."
+      },
+      "u": "http://mp.weixin.qq.com/s?__biz=MzkzMjY2ODUyNw==&mid=2247485554&idx=1&sn=7e923756842252a86d6a5c51096d80a6"
+    },
+    {
+      "date": "2025-05-12",
+      "type": "media",
+      "pl": "wechat",
+      "src": {
+        "zh": "科研任我行（微信公众号）",
+        "en": "Keyan Ren Wo Xing (WeChat)"
+      },
+      "t": {
+        "zh": "「纯计算」AFM 解读：配体金团簇高低自旋异构与单簇结输运",
+        "en": "Pure Computation column: spin isomers and transport in ligand-protected Au clusters"
+      },
+      "d": {
+        "zh": "梳理中心替位掺杂 Fe/Cr/Mn 构建 M@Au₈ 的思路，以及势能曲线、磁化率、EPR 与透射谱中的构效关系。",
+        "en": "Covers the central-substitution strategy for M@Au8 and the structure-property relations seen in potential-energy curves, magnetic susceptibility, EPR and transmission spectra."
+      },
+      "u": "http://mp.weixin.qq.com/s?__biz=MzkxOTQxNDQyNw==&mid=2247520687&idx=2&sn=ad424e044c4e3d486f8ef20fbefddff8"
     }
   ],
 
