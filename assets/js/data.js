@@ -6,7 +6,7 @@
 
 window.LAB = {
   meta: {
-    updated: "2026-11-12",
+    updated: "2026-12-08",
     version: "1.0"
   },
 
@@ -55,7 +55,7 @@ window.LAB = {
 
   /* ---------------- 关键数据 ---------------- */
   stats: [
-    { n: "70", suffix: "+", zh: "SCI 论文", en: "SCI papers", note: { zh: "累计发表", en: "total" } },
+    { n: "71", suffix: "+", zh: "SCI 论文", en: "SCI papers", note: { zh: "累计发表", en: "total" } },
     { n: "30", suffix: "", zh: "第一 / 通讯作者", en: "first / corresponding", note: { zh: "独立成果", en: "as lead author" } },
     { n: "2700", suffix: "+", zh: "他引次数", en: "citations", note: { zh: "Web of Science", en: "Web of Science" } },
     { n: "23", suffix: "", zh: "h 因子", en: "h-index", note: { zh: "4 篇 ESI 高被引", en: "4 ESI highly cited" } }
@@ -144,6 +144,7 @@ window.LAB = {
   /* ---------------- 论文 ---------------- */
   papers: [
     /* 2026 */
+    { y: 2026, a: "X. Diao, X. Yu, S. Zhou, J. Zhao, W. Pei", j: "J. Phys. Chem. Lett.", d: "在线发表, 卷页待定", u: "https://doi.org/10.1021/acs.jpclett.6c03570", sel: true, t: "Decoherence Dynamics and Magnetic Tuning of Point-Defect Spin Qubits in Monolayer h-BN" },
     { y: 2026, a: "Y. Song, Y. Zhou, X. Yu*, S. Zhou*, W. Pei*, J. Zhao", j: "Inorg. Chem.", d: "DOI: 10.1021/acs.inorgchem.6c02063", n: "本科生一作" },
     { y: 2026, a: "X. Yu, Q. Gao, Y. Chen, W. Pei*, X. Zhang, Y. Su, J. Zhao", j: "J. Phys. Chem. Lett.", d: "17, 12118–12124", u: "https://doi.org/10.1021/acs.jpclett.6c02587", sel: true, t: "Ultrafast Core–Shell Spin Transfer and Spin-Selective Relaxation in an Endohedral Cage Cluster" },
     { y: 2026, a: "Z. Wang, Z. Huang, W. Pei*, F. Zhao*, T. Liu*", j: "Laser Photonics Rev.", d: "e71759", u: "https://doi.org/10.1002/lpor.71759", sel: true, t: "Emergent Self-Trapped Excitonic Behavior Arising From the Interplay of Size, Solvent, and Dopants in Black Phosphorus Quantum Dots" },
@@ -430,6 +431,24 @@ window.LAB = {
 
   /* ---------------- 新闻动态 ---------------- */
   news: [
+    {
+      "date": "2026-12-07",
+      "type": "group",
+      "pl": "web",
+      "src": {
+        "zh": "J. Phys. Chem. Lett.（ACS 在线发表）",
+        "en": "J. Phys. Chem. Lett. (ACS online)"
+      },
+      "t": {
+        "zh": "JPCL 在线发表：单层 h-BN 点缺陷自旋量子比特的退相干与磁场调控",
+        "en": "JPCL online: decoherence and magnetic tuning of point-defect spin qubits in monolayer h-BN"
+      },
+      "d": {
+        "zh": "Xinhao Diao、Xueke Yu、Si Zhou、Jijun Zhao 与裴玮合作，用统一第一性原理流程筛选单层六方氮化硼中 18 种本征、碳/氧相关及空位复合缺陷，计算形成能、电荷转变能级、EPR 参数与退相干时间；0–50 mT 磁场对三重态 1/e 退相干时间的调控强于 ±1% 双轴应变。论文于 2026 年 12 月 7 日在线发表于 J. Phys. Chem. Lett.，DOI: 10.1021/acs.jpclett.6c03570。截至本次检索未见可核实的公众号推送日期，故按期刊在线发表日标注。",
+        "en": "Xinhao Diao, Xueke Yu, Si Zhou, Jijun Zhao and Wei Pei screen 18 native, carbon-, oxygen- and vacancy-complex defects in monolayer h-BN with a unified first-principles workflow, reporting formation energies, charge-transition levels, EPR parameters and coherence times. Magnetic fields up to 50 mT shift the 1/e decoherence times more strongly than +/-1% biaxial strain. Published online in J. Phys. Chem. Lett. on 7 December 2026, DOI: 10.1021/acs.jpclett.6c03570. No verifiable WeChat push date was found; the journal online date is used."
+      },
+      "u": "https://doi.org/10.1021/acs.jpclett.6c03570"
+    },
     {
       "date": "2025-04-21",
       "type": "media",

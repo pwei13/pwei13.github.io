@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-12",
-  "generated": "2026-11-12T09:57:38+08:00",
+  "updated": "2026-12-08",
+  "generated": "2026-12-08T09:08:55+08:00",
   "subject": "裴玮",
   "queries": {
     "web": [
@@ -23,7 +23,9 @@
       "扬州大学 裴玮 Phys. Rev. B 铁电极化 超快自旋动力学",
       "扬州大学 裴玮 高低自旋异构 Au 纳米团簇",
       "扬州大学 裴玮 三层金属 环 金属 自旋翻转 JACS",
-      "扬州大学 裴玮 X-MOL 自陷激子 解读"
+      "扬州大学 裴玮 X-MOL 自陷激子 解读",
+      "扬州大学 裴玮 h-BN 点缺陷 自旋量子比特 退相干",
+      "acs.jpclett.6c03570"
     ],
     "wechat": [
       "裴玮 扬州大学",
@@ -36,10 +38,30 @@
       "扬州大学 裴玮 功能磁性材料",
       "扬州大学 裴玮 高低自旋异构",
       "扬州大学 裴玮 CrI3 In2Se3",
-      "扬州大学 裴玮 邃瞳科学云"
+      "扬州大学 裴玮 邃瞳科学云",
+      "扬州大学 裴玮 h-BN 点缺陷 自旋量子比特",
+      "acs.jpclett.6c03570"
     ]
   },
   "items": [
+    {
+      "date": "2026-12-07",
+      "type": "group",
+      "pl": "web",
+      "src": {
+        "zh": "J. Phys. Chem. Lett.（ACS 在线发表）",
+        "en": "J. Phys. Chem. Lett. (ACS online)"
+      },
+      "t": {
+        "zh": "JPCL 在线发表：单层 h-BN 点缺陷自旋量子比特的退相干与磁场调控",
+        "en": "JPCL online: decoherence and magnetic tuning of point-defect spin qubits in monolayer h-BN"
+      },
+      "d": {
+        "zh": "Xinhao Diao、Xueke Yu、Si Zhou、Jijun Zhao 与裴玮合作，用统一第一性原理流程筛选单层六方氮化硼中 18 种本征、碳/氧相关及空位复合缺陷，计算形成能、电荷转变能级、EPR 参数与退相干时间；0–50 mT 磁场对三重态 1/e 退相干时间的调控强于 ±1% 双轴应变。论文于 2026 年 12 月 7 日在线发表于 J. Phys. Chem. Lett.，DOI: 10.1021/acs.jpclett.6c03570。截至本次检索未见可核实的公众号推送日期，故按期刊在线发表日标注。",
+        "en": "Xinhao Diao, Xueke Yu, Si Zhou, Jijun Zhao and Wei Pei screen 18 native, carbon-, oxygen- and vacancy-complex defects in monolayer h-BN with a unified first-principles workflow, reporting formation energies, charge-transition levels, EPR parameters and coherence times. Magnetic fields up to 50 mT shift the 1/e decoherence times more strongly than +/-1% biaxial strain. Published online in J. Phys. Chem. Lett. on 7 December 2026, DOI: 10.1021/acs.jpclett.6c03570. No verifiable WeChat push date was found; the journal online date is used."
+      },
+      "u": "https://doi.org/10.1021/acs.jpclett.6c03570"
+    },
     {
       "date": "2026-10-25",
       "type": "media",
