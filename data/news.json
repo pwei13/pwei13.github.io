@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08",
-  "generated": "2026-12-08T09:08:55+08:00",
+  "updated": "2026-12-10",
+  "generated": "2026-12-10T07:56:09+08:00",
   "subject": "裴玮",
   "queries": {
     "web": [
@@ -44,6 +44,78 @@
     ]
   },
   "items": [
+    {
+      "date": "2026-12-03",
+      "type": "group",
+      "pl": "web",
+      "src": {
+        "zh": "中共扬州大学委员会办公室 · 校党办〔2026〕27号",
+        "en": "Office of the CPC Yangzhou University Committee, Document No. 27 [2026]"
+      },
+      "t": {
+        "zh": "2026 年度扬州大学「校园先锋」表彰：裴玮获「科技先锋」、周羽获「学业先锋」",
+        "en": "2026 Yangzhou University Campus Pioneers: Wei Pei as Technology Pioneer, Yu Zhou as Academic Pioneer"
+      },
+      "d": {
+        "zh": "校党办〔2026〕27 号文件（2026 年 12 月 3 日）决定授予裴玮等 10 名同志「科技先锋」称号；附件名单中裴玮为物理科学与技术学院（集成电路学院）教师，周羽为同院「学业先锋」。文件由校党委办公室、校长办公室印发。",
+        "en": "Document No. 27 [2026], dated 3 December 2026, confers the title Technology Pioneer on Wei Pei and nine others. The attached list identifies Wei Pei as a faculty member of the School of Physical Science and Technology (Integrated Circuit Science and Engineering) and Yu Zhou of the same school as an Academic Pioneer."
+      },
+      "u": ""
+    },
+    {
+      "date": "2026-12-01",
+      "type": "group",
+      "pl": "wechat",
+      "src": {
+        "zh": "YZU研途有理（微信公众号）",
+        "en": "YZU Yan Tu You Li (WeChat)"
+      },
+      "t": {
+        "zh": "科学也偶像｜周羽：在团簇里「拨动」自旋的见证者",
+        "en": "Science Idol | Zhou Yu: watching spin being switched inside clusters"
+      },
+      "d": {
+        "zh": "扬州大学物理科学与技术学院研究生会「YZU研途有理」人物报道，介绍 2024 级硕士研究生周羽（师从裴玮副教授）。文中回顾其以第一作者发表的 JACS 2026, 148(26): 27688–27696（三层金属–环–金属团簇结构诱导自旋翻转，DOI: 10.1021/jacs.6c07842）与 JPCL 2025, 16(33): 8613–8620（M@Au₁₂ 配体依赖自旋轨道耦合），并介绍其在内嵌富勒烯与单分子偶极开关中的合作贡献。推送时间由公众号正文直接读取，为 2026 年 12 月 1 日 18:17。",
+        "en": "A profile published by the graduate student union of the School of Physical Science and Technology at Yangzhou University, introducing Zhou Yu, a 2024 master's student supervised by Associate Professor Wei Pei. It reviews his first-author JACS 2026, 148(26): 27688-27696 on structure-induced spin switching in triple-decker metal-ring-metal nanoclusters (DOI: 10.1021/jacs.6c07842) and JPCL 2025, 16(33): 8613-8620 on ligand-dependent spin-orbit coupling in M@Au12, together with collaborative work on endohedral fullerenes and single-molecule dipole switching. The push time was read directly from the article page as 1 December 2026, 18:17."
+      },
+      "u": "https://mp.weixin.qq.com/s/XTMFXN5wcpsYwcwPVubBAg"
+    },
+    {
+      "date": "2026-09-08",
+      "type": "group",
+      "pl": "wechat",
+      "src": {
+        "zh": "扬州大学物理科学与技术学院（微信公众号）",
+        "en": "School of Physical Science and Technology, Yangzhou University (WeChat)"
+      },
+      "t": {
+        "zh": "我院举办2026级研究生开学典礼暨新生入学教育第一课",
+        "en": "School holds 2026 graduate orientation and first research-integrity lecture"
+      },
+      "d": {
+        "zh": "学院公众号报道 9 月 6 日举行的 2026 级研究生开学典礼。裴玮副教授作为教师代表发言，结合科研经历勉励新生主动自觉、练好基本功、正视科研失败、严守学术底线，并加强与导师和师兄师姐交流。推送时间由公众号正文直接读取，为 2026 年 9 月 8 日 22:25。",
+        "en": "The school's WeChat account reports the 2026 graduate orientation held on 6 September. Associate Professor Wei Pei spoke as a faculty representative, urging students to take initiative, build a solid foundation, accept research setbacks, uphold academic integrity and communicate with supervisors and senior students. The push time was read directly from the article page as 8 September 2026, 22:25."
+      },
+      "u": "https://mp.weixin.qq.com/s/a009ETYcGtFn1lvUfb5rSw"
+    },
+    {
+      "date": "2026-01-07",
+      "type": "talk",
+      "pl": "wechat",
+      "src": {
+        "zh": "扬州大学物理科学与技术学院（微信公众号）",
+        "en": "School of Physical Science and Technology, Yangzhou University (WeChat)"
+      },
+      "t": {
+        "zh": "薪火传精神，科技报家国｜姚建铨院士扬大开讲！",
+        "en": "Academician Yao Jianquan lectures at Yangzhou University on scientific spirit"
+      },
+      "d": {
+        "zh": "学院公众号报道 1 月 6 日科学家精神百场讲坛走进扬州大学，中国科学院院士姚建铨作主题宣讲。深度对话环节中，院长涂育松介绍学院学科布局，裴玮副教授与况小梅老师作为教师代表结合科研经历分享感悟。推送时间由公众号正文直接读取，为 2026 年 1 月 7 日 17:54。",
+        "en": "The school's WeChat account reports the 6 January lecture by Academician Yao Jianquan of the Chinese Academy of Sciences at Yangzhou University. In the dialogue session, Dean Tu Yusong introduced the school's disciplines, and Associate Professor Wei Pei and Kuang Xiaomei shared research experiences as faculty representatives. The push time was read directly from the article page as 7 January 2026, 17:54."
+      },
+      "u": "https://mp.weixin.qq.com/s/mUJ4IF721iXaxJ3lGse7XQ"
+    },
     {
       "date": "2026-12-07",
       "type": "group",
