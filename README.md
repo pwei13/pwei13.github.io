@@ -106,6 +106,8 @@ python scripts/fetch_news.py --limit 40      # 最多保留 40 条
 
 **缓存版本戳**：`index.html` 引用的 `site.css` / `data.js` / `app.js` 带 `?v=YYYYMMDD`。每次改动这三个文件后请同步更新戳，否则浏览器与 GitHub Pages CDN 可能继续用旧副本。`build_standalone.py` 用正则匹配，容忍带版本戳的写法。
 
+**可配置自动更新流水线**：`scripts/auto_update/` 提供配置驱动的检索、去重、相关性/可信度/时效性评分、审核队列与写入逻辑。默认 `review.mode = dry_run`，只生成候选与日志，不改动站点文件；改为 `review` 或 `auto` 后才进入审核或自动发布。字段定义、判断标准、触发条件、重试与日志要求见该目录的 `README.md`。运行 `python scripts/auto_update/pipeline.py --validate-config` 校验配置，`--dry-run` 试跑。
+
 **检索配置**（脚本顶部，按需修改）：
 
 - `WEB_QUERIES` / `WECHAT_QUERIES`：检索词

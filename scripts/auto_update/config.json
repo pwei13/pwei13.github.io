@@ -1,0 +1,183 @@
+{
+  "version": 1,
+  "timezone": "+08:00",
+  "paths": {
+    "news_json": "data/news.json",
+    "data_js": "assets/js/data.js",
+    "index_html": "index.html",
+    "standalone_script": "scripts/build_standalone.py",
+    "log_dir": "logs/auto_update",
+    "state_dir": "state/auto_update",
+    "candidates": "state/auto_update/candidates.json",
+    "review_queue": "state/auto_update/review_queue.json",
+    "last_run": "state/auto_update/last_run.json"
+  },
+  "subject": {
+    "name_zh": "裴玮",
+    "name_en": "Wei Pei",
+    "email": "pwei@yzu.edu.cn",
+    "orcid": "0000-0002-7367-4618"
+  },
+  "matching": {
+    "must_match": ["裴玮", "Pei Wei", "Wei Pei", "pwei@yzu", "周羽"],
+    "required_context": ["扬州大学", "扬州大学物理", "Yangzhou University", "YangzhouUniversity", "yzU", "pwei@yzu"],
+    "topic_terms": [
+      "团簇", "单团簇器件", "单分子器件", "超原子", "自旋翻转", "自旋开关",
+      "黑磷量子点", "自陷激子", "铁电异质结", "合金化光电子开关",
+      "h-BN", "点缺陷", "自旋量子比特", "Mn@Sn12", "CrI3", "In2Se3",
+      "JACS", "Phys. Rev. B", "J. Phys. Chem. Lett.", "Small",
+      "6c07842", "5c19434", "61jx-t2ky", "6c03570", "lpor.71759",
+      "校园先锋", "科技先锋", "学业先锋", "国家奖学金", "学术报告", "学术交流"
+    ],
+    "exclude_terms": [
+      "中国电机工程学报", "水文地质", "工程地质", "电力系统", "配电网", "矿山",
+      "中国互联网协会", "副秘书长", "边端智能"
+    ],
+    "group_hints": ["扬州大学物理", "扬州大学", "物理科学与技术学院", "集成电路学院", "YZU研途有理"],
+    "case_sensitive": false,
+    "normalize_whitespace": true
+  },
+  "sources": [
+    {
+      "id": "web_bing",
+      "type": "web",
+      "enabled": true,
+      "tier": "B",
+      "label": "Bing 全网检索",
+      "queries": [
+        "裴玮 扬州大学 团簇",
+        "扬州大学 裴玮 JACS 自旋",
+        "扬州大学 裴玮 h-BN 点缺陷 自旋量子比特",
+        "扬州大学 裴玮 校园先锋 科技先锋",
+        "科学也偶像 周羽 扬州大学 团簇"
+      ],
+      "limit": 20,
+      "delay_seconds": 0.8
+    },
+    {
+      "id": "wechat_sogou",
+      "type": "wechat",
+      "enabled": true,
+      "tier": "B",
+      "label": "搜狗微信检索",
+      "queries": [
+        "裴玮 扬州大学",
+        "扬州大学 裴玮 团簇",
+        "扬州大学物理 开学典礼 裴玮",
+        "YZU研途有理 周羽",
+        "扬州大学 校园先锋 裴玮"
+      ],
+      "limit": 12,
+      "delay_seconds": 1.2,
+      "enrich": true
+    },
+    {
+      "id": "rss_sciencenet",
+      "type": "rss",
+      "enabled": false,
+      "tier": "A",
+      "label": "科学网 RSS",
+      "urls": []
+    },
+    {
+      "id": "crossref",
+      "type": "crossref",
+      "enabled": true,
+      "tier": "A",
+      "label": "Crossref",
+      "queries": ["Wei Pei Yangzhou University", "Wei Pei cluster Yangzhou"],
+      "rows": 20
+    },
+    {
+      "id": "orcid",
+      "type": "orcid",
+      "enabled": true,
+      "tier": "A",
+      "label": "ORCID",
+      "orcid": "0000-0002-7367-4618"
+    },
+    {
+      "id": "arxiv",
+      "type": "arxiv",
+      "enabled": true,
+      "tier": "B",
+      "label": "arXiv",
+      "queries": ["all:\"Wei Pei\" AND all:Yangzhou"],
+      "max_results": 20
+    }
+  ],
+  "dedupe": {
+    "frontend_prefix_chars": 26,
+    "similarity_threshold": 0.86,
+    "check_existing_news_json": true,
+    "check_existing_data_js": true,
+    "node_bin": "node"
+  },
+  "scoring": {
+    "weights": {
+      "name": 30,
+      "context": 25,
+      "topic": 20,
+      "source_tier": 10,
+      "corroboration": 10,
+      "freshness": 5
+    },
+    "tier_scores": {"A": 90, "B": 70, "C": 50},
+    "freshness_days": {"1": 100, "7": 80, "30": 50, "default": 20},
+    "inferred_date_score_cap": 60
+  },
+  "decision": {
+    "max_age_days": 30,
+    "future_date_tolerance_days": 1,
+    "auto_publish": {
+      "min_relevance": 60,
+      "min_credibility": 70,
+      "min_timeliness": 60,
+      "require_verified_date": true,
+      "min_source_tier": "A"
+    },
+    "review": {
+      "min_relevance": 40,
+      "min_credibility": 50,
+      "min_timeliness": 30
+    },
+    "max_items_per_run": 10
+  },
+  "review": {
+    "mode": "dry_run",
+    "approvers": ["pwei@yzu.edu.cn"],
+    "require_two_person_rule": false,
+    "note": "mode 可选 auto / review / dry_run；默认 dry_run，仅生成候选，不改站点文件"
+  },
+  "retry": {
+    "max_attempts": 3,
+    "backoff_seconds": 2,
+    "max_backoff_seconds": 30,
+    "timeout_seconds": 18,
+    "retry_statuses": [408, 429, 500, 502, 503, 504]
+  },
+  "logging": {
+    "level": "INFO",
+    "format": "jsonl",
+    "retention_days": 90,
+    "log_path": "logs/auto_update/pipeline.jsonl"
+  },
+  "update": {
+    "bump_cache_stamp": true,
+    "rebuild_standalone": true,
+    "update_timestamps": true,
+    "git": {
+      "enabled": false,
+      "branch": "main",
+      "push": false,
+      "commit_prefix": "chore(auto-update):",
+      "tls_args": ["-c", "http.schannelCheckRevoke=false", "-c", "http.sslVerify=false"]
+    }
+  },
+  "schedule": {
+    "enabled": false,
+    "timezone": "Asia/Shanghai",
+    "cron": "0 8 * * *",
+    "description": "每日 08:00 触发；实际调度由系统 cron、GitHub Actions 或 WorkBuddy 自动化承担"
+  }
+}
