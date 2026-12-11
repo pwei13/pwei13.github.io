@@ -6,7 +6,7 @@
 
 window.LAB = {
   meta: {
-    updated: "2026-12-10",
+    updated: "2026-12-11",
     version: "1.0"
   },
 
@@ -40,8 +40,8 @@ window.LAB = {
         en: "Wei Pei is an Associate Professor and Ph.D. supervisor at the School of Physical Science and Technology (School of Integrated Circuits), Yangzhou University. He received his B.S. in Materials Physics from Northwest Normal University in 2017 and his Ph.D. in Condensed Matter Physics from Dalian University of Technology in 2022, working with Prof. Si Zhou and Prof. Jijun Zhao. He joined Yangzhou University in July 2022, was promoted to Associate Professor in July 2024, and was appointed Ph.D. supervisor in October 2026."
       },
       {
-        zh: "课题组以原子精确的配体保护金属团簇为核心体系，围绕「结构—电子结构—激发态动力学—器件功能」这条主线，综合第一性原理计算、非绝热分子动力学与量子输运模拟，理解团簇的发光、磁性、催化与电输运行为，并据此设计单团簇光电子与自旋电子器件。迄今发表 SCI 论文 60 余篇，其中第一/通讯作者 30 篇，累计他引 2700 余次，h 因子 23，4 篇入选 ESI 高被引论文、1 篇入选 ESI 热点论文。",
-        en: "The group works on atomically precise ligand-protected metal clusters, following a single thread from structure to electronic structure, excited-state dynamics, and device function. Combining first-principles calculations, nonadiabatic molecular dynamics, and quantum transport simulations, we aim to understand luminescence, magnetism, catalysis, and charge transport in clusters, and to design single-cluster optoelectronic and spintronic devices. He has published over 60 SCI papers (30 as first/corresponding author) with more than 2,700 citations and an h-index of 23; four papers are ESI Highly Cited and one is an ESI Hot Paper."
+        zh: "课题组以原子精确的配体保护金属团簇为核心体系，围绕「结构—电子结构—激发态动力学—器件功能」这条主线，综合第一性原理计算、非绝热分子动力学与量子输运模拟，理解团簇的发光、磁性、催化与电输运行为，并据此设计单团簇光电子与自旋电子器件。迄今发表 SCI 论文 60 余篇，其中第一/通讯作者 30 篇，累计他引 2700 余次，h 因子 26，4 篇入选 ESI 高被引论文、1 篇入选 ESI 热点论文。",
+        en: "The group works on atomically precise ligand-protected metal clusters, following a single thread from structure to electronic structure, excited-state dynamics, and device function. Combining first-principles calculations, nonadiabatic molecular dynamics, and quantum transport simulations, we aim to understand luminescence, magnetism, catalysis, and charge transport in clusters, and to design single-cluster optoelectronic and spintronic devices. He has published over 60 SCI papers (30 as first/corresponding author) with more than 2,700 citations and an h-index of 26; four papers are ESI Highly Cited and one is an ESI Hot Paper."
       }
     ],
     timeline: [
@@ -58,7 +58,7 @@ window.LAB = {
     { n: "71", suffix: "+", zh: "SCI 论文", en: "SCI papers", note: { zh: "累计发表", en: "total" } },
     { n: "30", suffix: "", zh: "第一 / 通讯作者", en: "first / corresponding", note: { zh: "独立成果", en: "as lead author" } },
     { n: "2700", suffix: "+", zh: "他引次数", en: "citations", note: { zh: "Web of Science", en: "Web of Science" } },
-    { n: "23", suffix: "", zh: "h 因子", en: "h-index", note: { zh: "4 篇 ESI 高被引", en: "4 ESI highly cited" } }
+    { n: "26", suffix: "", zh: "h 因子", en: "h-index", note: { zh: "4 篇 ESI 高被引", en: "4 ESI highly cited" } }
   ],
 
   /* ---------------- 研究方向 ---------------- */
@@ -323,11 +323,23 @@ window.LAB = {
         },
         {
           zh: "庞芳", en: "Fang Pang", role: { zh: "2025 级硕士", en: "M.Sc. 2025" },
-          notes: [{ zh: "物理学 · 凝聚态物理 · 全日制学术型硕士", en: "Condensed matter physics · full-time M.Sc. by research" }]
+          notes: [
+            { zh: "物理学 · 凝聚态物理 · 全日制学术型硕士", en: "Condensed matter physics · full-time M.Sc. by research" },
+            { zh: "2026 年 5 月扬州大学「优秀共青团员」", en: "Outstanding Communist Youth League Member, Yangzhou University, May 2026" },
+            { zh: "2026 年 6 月第二届「羽」林争锋羽毛球团体赛三等奖（成员）", en: "Third Prize, 2nd badminton team competition (member), June 2026" },
+            { zh: "2025 年 12 月第十一届学生羽毛球比赛混合团体第四名（成员）", en: "Fourth place, mixed team, 11th Student Badminton Competition (member), December 2025" }
+          ]
         },
         {
           zh: "毛永强", en: "Yongqiang Mao", role: { zh: "2025 级硕士", en: "M.Sc. 2025" },
           notes: [{ zh: "电子信息 · 全日制专业学位硕士", en: "Electronic Information · professional M.Sc." }]
+        },
+        {
+          zh: "刁欣皓", en: "Xinhao Diao", role: { zh: "2025 级硕士", en: "M.Sc. 2025" },
+          notes: [
+            { zh: "电子信息 · 全日制专业学位硕士", en: "Electronic Information · professional M.Sc." },
+            { zh: "J. Phys. Chem. Lett. (2026) 第一作者：单层 h-BN 点缺陷自旋量子比特的退相干与磁场调控", en: "First author, J. Phys. Chem. Lett. (2026): decoherence and magnetic tuning of point-defect spin qubits in monolayer h-BN" }
+          ]
         },
         {
           zh: "鲍一凡", en: "Yifan Bao", role: { zh: "2026 级硕士", en: "M.Sc. 2026" },
@@ -339,6 +351,14 @@ window.LAB = {
         },
         {
           zh: "余圣泽", en: "Shengze Yu", role: { zh: "2026 级硕士", en: "M.Sc. 2026" },
+          notes: [{ zh: "物理学 · 凝聚态物理 · 全日制学术型硕士", en: "Condensed matter physics · full-time M.Sc. by research" }]
+        },
+        {
+          zh: "杨夏硕", en: "Xiangshuo Yang", role: { zh: "2026 级硕士", en: "M.Sc. 2026" },
+          notes: [{ zh: "物理学 · 凝聚态物理 · 全日制学术型硕士", en: "Condensed matter physics · full-time M.Sc. by research" }]
+        },
+        {
+          zh: "胡可", en: "Ke Hu", role: { zh: "2026 级硕士", en: "M.Sc. 2026" },
           notes: [{ zh: "物理学 · 凝聚态物理 · 全日制学术型硕士", en: "Condensed matter physics · full-time M.Sc. by research" }]
         }
       ]
